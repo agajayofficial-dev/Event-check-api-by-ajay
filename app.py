@@ -69,7 +69,7 @@ def decode_bytes(val):
     return val
 
 def get_jwt_token(session, uid, password):
-    url = f"https://spidey-jwt-gen.vercel.app/guest?uid={uid}&password={password}"
+    url = f"https://free-fire-official-jwt-token-api.vercel.app/token?uid={uid}&password={password}"
     try:
         response = session.get(url, timeout=6)
         if response.status_code == 200:
